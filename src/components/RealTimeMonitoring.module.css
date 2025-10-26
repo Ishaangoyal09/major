@@ -1,0 +1,29 @@
+/* Real-time monitoring chart styles */
+.metricBar {
+  transition: height 0.3s ease-in-out;
+}
+
+.cpuBar {
+  background-color: rgb(239 68 68);
+}
+
+.memoryBar {
+  background-color: rgb(249 115 22);
+}
+
+.latencyBar {
+  background-color: rgb(34 197 94);
+}
+
+/* Dynamic height classes */
+.cpuBarHeight {
+  height: var(--cpu-height, 0px);
+}
+
+.memoryBarHeight {
+  height: var(--memory-height, 0px);
+}
+
+.latencyBarHeight {
+  height: var(--latency-height, 0px);
+}

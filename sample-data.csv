@@ -1,0 +1,22 @@
+timestamp,event_type,severity,source_ip,destination_ip,user_id,description,status
+2024-01-15 09:30:15,login,info,192.168.1.100,10.0.0.1,user001,Successful login attempt,success
+2024-01-15 09:32:45,file_access,low,192.168.1.100,10.0.0.2,user001,Accessed document.pdf,success
+2024-01-15 09:35:22,login,failed,192.168.1.105,10.0.0.1,user002,Failed login attempt,failed
+2024-01-15 09:38:11,network_scan,high,192.168.1.200,10.0.0.0/24,anonymous,Port scan detected,blocked
+2024-01-15 09:41:33,data_export,medium,192.168.1.100,10.0.0.3,user001,Exported user data,success
+2024-01-15 09:44:55,privilege_escalation,critical,192.168.1.100,10.0.0.1,user003,Admin access requested,pending
+2024-01-15 09:47:12,malware_detection,critical,192.168.1.150,10.0.0.4,system,Malware detected in file,quarantined
+2024-01-15 09:50:28,brute_force,high,192.168.1.205,10.0.0.1,anonymous,Multiple failed login attempts,blocked
+2024-01-15 09:53:41,data_access,low,192.168.1.100,10.0.0.5,user001,Read configuration file,success
+2024-01-15 09:56:17,network_anomaly,medium,192.168.1.110,10.0.0.0/16,anonymous,Unusual traffic pattern detected,investigating
+2024-01-15 09:59:03,backup,info,192.168.1.100,10.0.0.6,system,Automated backup completed,success
+2024-01-15 10:02:15,file_modification,medium,192.168.1.100,10.0.0.2,user002,Modified settings.xml,success
+2024-01-15 10:05:44,login,info,192.168.1.120,10.0.0.1,user004,Successful login attempt,success
+2024-01-15 10:08:32,data_breach,critical,192.168.1.200,10.0.0.7,anonymous,Unauthorized data access attempt,blocked
+2024-01-15 10:11:19,system_update,info,192.168.1.100,10.0.0.8,system,Security patches installed,success
+2024-01-15 10:14:27,logout,info,192.168.1.100,10.0.0.1,user001,User logged out,success
+2024-01-15 10:17:53,api_access,low,192.168.1.130,10.0.0.9,user003,API endpoint accessed,success
+2024-01-15 10:20:11,certificate_expiry,warning,192.168.1.100,10.0.0.10,system,SSL certificate expires in 30 days,alert
+2024-01-15 10:23:38,database_query,medium,192.168.1.100,10.0.0.11,user002,Complex query executed,success
+2024-01-15 10:26:45,file_upload,low,192.168.1.100,10.0.0.12,user004,Uploaded report.docx,success
+
